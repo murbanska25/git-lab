@@ -1,1 +1,2 @@
-to jest pierwsza linijka
+to jest pierwsza linijka kodu
+to jest druga 
